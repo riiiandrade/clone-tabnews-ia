@@ -15,6 +15,15 @@ body {
   color: #111111;
 }
 
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 52rem;
+  text-align: center;
+}
+
 h1 {
   font-size: clamp(2rem, 5vw, 4.25rem);
   font-weight: 700;
@@ -22,4 +31,22 @@ h1 {
   letter-spacing: -0.02em;
   text-align: center;
   color: #111111;
+}
+
+.stats {
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.5;
+  color: #111111;
+}
+
+.official-link {
+  font-size: 1rem;
+  color: #111111;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  transition: opacity 0.15s ease;
+}
+
+.official-link:hover {
+  opacity: 0.7;
 }
