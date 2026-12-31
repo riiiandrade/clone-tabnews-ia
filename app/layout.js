@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "ola",
+  title: "Estamos construindo a pagina",
   description: "Implementação do tabnews.com.br para curso.dev",
 };
 
