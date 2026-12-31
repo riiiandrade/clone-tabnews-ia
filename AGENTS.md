@@ -1,30 +1,17 @@
 # AGENTS.md
 
 ## Sobre o Projeto
-`clone-tabnews-ia` é uma implementação do [tabnews.com.br](https://tabnews.com.br) para o [curso.dev](https://curso.dev) utilizando agentes de IA.
+`clone-tabnews-ia` é uma implementação do [tabnews.com.br](https://tabnews.com.br) para o [curso.dev](https://curso.dev) desenvolvida com auxílio de agentes de IA.
 
-## Stack e Versões
-- **Runtime / Gerenciador**: Node.js `v26.15.1`, npm `11.21.3`
-- **Framework**: Next.js `16.5.3` (App Router, JavaScript com `"type": "module"`, Turbopack)
-- **UI**: React `19.3.1` e React DOM `19.3.1`
-- **Estilização**: CSS puro (`app/globals.css`)
+## Stack e Convenções
+- **Framework**: Next.js (App Router) com React e JavaScript (`"type": "module"`).
+- **Estilização**: CSS puro.
+- **Fonte da verdade**: Consulte `package.json` para versões de dependências e scripts disponíveis.
 
-## Estrutura do Projeto
-```text
-clone-tabnews-ia/
-├── app/
-│   ├── globals.css      # Estilos globais
-│   ├── layout.js        # Layout raiz e metadados
-│   └── page.js          # Página inicial (/)
-├── .gitignore           # Arquivos ignorados pelo Git
-├── AGENTS.md            # Contexto e estrutura do projeto para agentes de IA
-├── next.config.mjs      # Configuração do Next.js
-├── package.json         # Dependências e scripts
-├── package-lock.json    # Lockfile das dependências
-└── README.md            # Descrição do projeto
-```
+## Organização
+- `app/`: rotas, layouts e páginas da aplicação (App Router).
+- `next.config.mjs`: configuração do Next.js.
 
-## Scripts Disponíveis
-- `npm run dev` — inicia o servidor de desenvolvimento (`next dev`)
-- `npm run build` — gera o build de produção (`next build`)
-- `npm run start` — inicia o servidor de produção (`next start`)
+## Diretrizes para Agentes
+- Verifique sempre `package.json` antes de assumir dependências, versões ou scripts disponíveis.
+- Execute `npm run build` após alterações relevantes para validar a compilação.
