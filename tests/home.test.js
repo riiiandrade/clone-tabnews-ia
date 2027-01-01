@@ -100,7 +100,7 @@ describe("Next.js production server", () => {
     const body = await response.text();
 
     expect(response.status).toBe(200);
-    expect(body).toContain("Estamos construindo a pagina");
+    expect(body).toMatch(/<h1[^>]*>Estamos construindo a pagina<\/h1>/);
   });
 
   it("returns 404 for a non-existent route", async () => {
