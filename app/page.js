@@ -34,7 +34,7 @@ export default async function Home() {
 
   return (
     <main className="container">
-      <h1>Estamos construindo a pagina</h1>
+      <h1>Pagina quebrada de proposito</h1>
 
       <p className="stats">
         {totalContents !== null
