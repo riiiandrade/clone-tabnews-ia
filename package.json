@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "prepare": "husky"
   },
   "repository": {
     "type": "git",
@@ -22,6 +23,13 @@
     "url": "https://github.com/riiiandrade/clone-tabnews-ia/issues"
   },
   "homepage": "https://github.com/riiiandrade/clone-tabnews-ia#readme",
+  "lint-staged": {
+    "*.{js,jsx,mjs,cjs,ts,tsx}": [
+      "eslint",
+      "prettier --check"
+    ],
+    "*.{json,css,md,yml,yaml}": "prettier --check"
+  },
   "dependencies": {
     "next": "^16.5.3",
     "react": "^19.3.1",
@@ -31,6 +39,8 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
     "eslint-config-prettier": "^10.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3"
   }
 }
