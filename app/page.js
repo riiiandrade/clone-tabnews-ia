@@ -10,7 +10,7 @@ async function getTotalPublishedContents() {
         method: "HEAD",
         next: { revalidate: 60 },
         signal: AbortSignal.timeout(5000),
-      }
+      },
     );
 
     if (!response.ok) {
